@@ -1,0 +1,78 @@
+2026-12-26 15:23:24,752 - __main__ - INFO - SpecSense AI application started
+2026-12-26 15:23:25,231 - __main__ - INFO - Loading datasets
+2026-12-26 15:23:25,231 - src.data_processing - INFO - Loading datasets
+2026-12-26 15:23:25,255 - src.data_processing - INFO - Datasets loaded successfully
+2026-12-26 15:23:25,269 - src.data_processing - ERROR - Error while loading or processing datasets
+Traceback (most recent call last):
+  File "C:\Users\gsaru\OneDrive\Documents\Jothi\SpecSense-AI\specsense\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'budget'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\gsaru\OneDrive\Documents\Jothi\SpecSense-AI\src\data_processing.py", line 37, in load_datasets
+    users_df["budget"] = pd.to_numeric(users_df["budget"], errors="coerce")
+                                       ~~~~~~~~^^^^^^^^^^
+  File "C:\Users\gsaru\OneDrive\Documents\Jothi\SpecSense-AI\specsense\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gsaru\OneDrive\Documents\Jothi\SpecSense-AI\specsense\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'budget'
+2026-12-26 15:27:45,047 - __main__ - INFO - SpecSense AI application started
+2026-12-26 15:27:45,521 - __main__ - INFO - Loading datasets
+2026-12-26 15:27:45,522 - src.data_processing - INFO - Loading datasets
+2026-12-26 15:27:45,538 - src.data_processing - INFO - Datasets loaded successfully
+2026-12-26 15:27:45,591 - src.data_processing - INFO - Dataset cleaning and preprocessing completed
+2026-12-26 15:28:02,326 - __main__ - INFO - SpecSense AI application started
+2026-12-26 15:28:06,018 - __main__ - INFO - SpecSense AI application started
+2026-12-26 15:29:06,142 - __main__ - INFO - SpecSense AI application started
+2026-12-26 15:29:06,370 - __main__ - INFO - SpecSense AI application started
+2026-12-26 15:29:06,393 - __main__ - INFO - Recommendation process started
+2026-12-26 15:29:06,395 - src.user_profile - INFO - Retrieving user profile
+2026-12-26 15:29:06,404 - src.user_profile - INFO - User profile retrieved successfully
+2026-12-26 15:29:06,406 - src.query_understanding - INFO - Starting query understanding
+2026-12-26 15:29:07,128 - src.query_understanding - INFO - Query understanding completed
+2026-12-26 15:29:07,128 - src.requirement_validation - INFO - Validating requirements
+2026-12-26 15:29:07,129 - src.requirement_validation - INFO - Requirement validation completed
+2026-12-26 15:29:07,129 - src.product_matching - INFO - Starting product matching
+2026-12-26 15:29:07,140 - src.product_matching - INFO - Product matching completed: 234 products found
+2026-12-26 15:29:07,143 - src.recommendation - INFO - Starting product recommendation
+2026-12-26 15:29:07,170 - src.recommendation - INFO - Product recommendation completed
+2026-12-26 15:29:07,170 - src.gap_detection - INFO - Starting gap detection
+2026-12-26 15:29:07,176 - src.gap_detection - WARNING - Missing requirements detected: ['coding']
+2026-12-26 15:29:07,240 - src.explanation - INFO - Generating AI explanation
+2026-12-26 15:29:09,422 - src.explanation - INFO - AI explanation generated successfully
+2026-12-26 15:29:09,424 - __main__ - INFO - Recommendation process completed
+2026-12-26 15:36:10,108 - __main__ - INFO - SpecSense AI application started
+2026-12-26 15:36:16,127 - __main__ - INFO - SpecSense AI application started
+2026-12-26 15:36:37,034 - __main__ - INFO - SpecSense AI application started
+2026-12-26 15:36:37,264 - __main__ - INFO - SpecSense AI application started
+2026-12-26 15:36:37,300 - __main__ - INFO - Recommendation process started
+2026-12-26 15:36:37,301 - __main__ - INFO - Retrieving user profile
+2026-12-26 15:36:37,301 - src.user_profile - INFO - Retrieving user profile
+2026-12-26 15:36:37,303 - src.user_profile - INFO - User profile retrieved successfully
+2026-12-26 15:36:37,303 - __main__ - INFO - Understanding user query
+2026-12-26 15:36:37,303 - src.query_understanding - INFO - Starting query understanding
+2026-12-26 15:36:37,913 - src.query_understanding - INFO - Query understanding completed
+2026-12-26 15:36:37,913 - __main__ - INFO - Validating requirements
+2026-12-26 15:36:37,914 - src.requirement_validation - INFO - Validating requirements
+2026-12-26 15:36:37,914 - src.requirement_validation - INFO - Requirement validation completed
+2026-12-26 15:36:37,915 - __main__ - INFO - Matching products
+2026-12-26 15:36:37,915 - src.product_matching - INFO - Starting product matching
+2026-12-26 15:36:37,920 - src.product_matching - INFO - Product matching completed: 234 products found
+2026-12-26 15:36:37,923 - __main__ - INFO - Ranking recommendations
+2026-12-26 15:36:37,926 - src.recommendation - INFO - Starting product recommendation
+2026-12-26 15:36:37,942 - src.recommendation - INFO - Product recommendation completed
+2026-12-26 15:36:37,942 - __main__ - INFO - Detecting requirement gaps
+2026-12-26 15:36:37,943 - src.gap_detection - INFO - Starting gap detection
+2026-12-26 15:36:37,946 - src.gap_detection - WARNING - Missing requirements detected: ['coding']
+2026-12-26 15:36:38,032 - src.explanation - INFO - Generating AI explanation
+2026-12-26 15:36:40,103 - src.explanation - INFO - AI explanation generated successfully
+2026-12-26 15:36:40,106 - __main__ - INFO - Recommendation process completed successfully
