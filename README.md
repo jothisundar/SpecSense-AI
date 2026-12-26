@@ -20,7 +20,7 @@ The system uses **Google Gemini API** to understand natural language queries and
 ## 🏗️ Project Architecture
 
 ```text
-SpecSenseAI/
+SpecSense-AI/
 │
 ├── data/
 │   ├── user_profile.csv
@@ -123,7 +123,7 @@ git clone https://github.com/jothisundar/SpecSense-AI.git
 ### Step 2: Navigate to the project directory
 
 ```bash
-cd SpecSenseAI
+cd SpecSense-AI
 ```
 
 ### Step 3: Create a virtual environment
