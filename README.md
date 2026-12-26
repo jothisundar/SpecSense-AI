@@ -166,7 +166,7 @@ Update the Gemini model name in `config.py` with a model available to your API k
 Place the following CSV files inside the `data/` directory:
 
 - `user_profiles.csv`
-- `product_catalog.csv
+- `product_catalog.csv`
 
 ## 📸 Application Screenshots
 
